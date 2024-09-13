@@ -1,0 +1,1 @@
+Why can we measure groups relative to another group, but not relative to average performance?
